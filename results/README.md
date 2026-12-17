@@ -9,7 +9,7 @@
 | Which method won? | [metrics.csv](metrics.csv) | One row for each model and condition. The map field averages all 510 query AP values. |
 | Why 70% EfficientNet? | [validation.csv](validation.csv) | Eleven candidates on 1,020 separate validation queries. |
 | Is the gap consistent? | [comparisons.csv](comparisons.csv) | Differences are lhs minus rhs. Bounds use 10,000 paired category resamples. |
-| Which searches failed? | [queries.csv](queries.csv) | The map field here is AP for one query. The first field named first gives the first retrieved image ID. |
+| Which searches failed? | [queries.csv](queries.csv) | The `map` column gives AP for one query. The `first` column identifies the highest-ranked gallery image. |
 | Which flowers were difficult? | [categories.csv](categories.csv) | Each category mean uses five queries. |
 | Did the same pictures stay near the top? | [diagnostics.csv](diagnostics.csv) | Counts, final positive ranks and the mean intersection of the two top-five lists. |
 | How fast was search? | [cost.csv](cost.csv) | Encoding time per image in a batch and separate single-query search timings, both in ms. Hybrid encoding adds the two component times. |

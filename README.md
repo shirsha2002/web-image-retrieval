@@ -2,17 +2,17 @@
 
 **Shirsha Mitra** · [@shirsha2002](https://github.com/shirsha2002) · Web Mining, College of Software Engineering, Sichuan University
 
-[Download the interactive demo](https://github.com/shirsha2002/web-image-retrieval/raw/refs/heads/main/docs/index.html) · [Read the 27-page report](report/Web-Image-Retrieval.pdf) · [Inspect the measurements](results/metrics.csv) · [Reproduce the experiment](REPRODUCE.md)
+**[Try the live demo](https://shirsha2002.github.io/web-image-retrieval/)** · [Read the 27-page report](report/Web-Image-Retrieval.pdf) · [Inspect the measurements](results/metrics.csv) · [Reproduce the experiment](REPRODUCE.md)
 
 How would you find more pictures of a flower if you didn't know its name? This project uses the pixels of a photograph to search a gallery of 1,020 images. It compares five ways to rank the results, including a combination of EfficientNet-B0 and ViT-B/16.
 
 **The hybrid returned a correct first image for 412 of 510 searches.** EfficientNet alone got 399 right and took about one twelfth as much time to encode a photograph in CPU batches.
 
-[![Shirsha Mitra’s flower search demo showing the sunflower query and five ranked results](figures/explorer.png)](https://github.com/shirsha2002/web-image-retrieval/raw/refs/heads/main/docs/index.html)
+[![Shirsha Mitra’s flower search demo showing the sunflower query and five ranked results](figures/explorer.png)](https://shirsha2002.github.io/web-image-retrieval/)
 
 ## Try three searches
 
-Save [the single HTML file](docs/index.html) using **Download raw file**, then open it in your browser. It includes all 510 query photographs and the top 20 results for each combination of model and color setting. The rankings were computed offline. To search with a new photograph, use [the Python search tool](REPRODUCE.md#search-with-your-own-photograph).
+[Open the explorer](https://shirsha2002.github.io/web-image-retrieval/) and select a sample button. For offline use, save [the single HTML file](docs/index.html) using **Download raw file** and open it in a browser. Both versions include all 510 queries and their precomputed top 20 results for each model and color setting. To search with a new photograph, use [the Python search tool](REPRODUCE.md#search-with-your-own-photograph).
 
 | Example | What to try | What happened |
 | --- | --- | --- |
