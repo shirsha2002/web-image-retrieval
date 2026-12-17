@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf binary
+*.npz binary
+*.npy binary
+*.png binary
+*.jpg binary
+docs/index.html -diff linguist-generated=true
+results/** linguist-generated=true
+figures/** linguist-generated=true
