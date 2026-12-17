@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Flower search | Shirsha Mitra</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1120px;padding:34px 5%;background:#f5f5ee;color:#17392e;font:16px/1.45 system-ui}header{letter-spacing:.16em;font-weight:bold;font-size:12px;border-bottom:1px solid #bec8bd;padding-bottom:13px}
+h1{font:clamp(32px,5vw,58px) Georgia;margin:24px 0 8px}p{max-width:760px}label{font-size:13px;font-weight:600}select,button{font-size:15px;background:white;border-radius:6px;color:inherit;border:1px solid #8b9f96;padding:10px;display:block;max-width:100%}button{background:#174937;color:white;cursor:pointer}nav,section{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:24px 0}section{align-items:center;background:#e3eade;padding:18px;gap:24px;border-radius:10px}h2{margin:5px 0 9px;font:28px Georgia}strong{font-size:21px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:14px}figure{margin:0}img{width:100%;display:block;border-radius:6px}#photo{width:146px}figcaption{font-size:14px;margin:6px 0 12px}small{color:#476257}b{display:block;color:#106143}b.no{color:#992f26}footer{border-top:1px solid #bec8bd;padding-top:14px;font-size:13px;margin-top:26px}
+a{color:inherit}header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.quick{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:14px}
+.quick button{background:transparent;color:#174937;font-size:14px;padding:5px 10px;border-radius:5px}
+.quick button:hover,.quick button[aria-pressed=true]{background:#dfe9db;border-color:#174937}
+@media(max-width:680px){body{padding:20px 4%}header{letter-spacing:.08em}nav{gap:10px}#grid{grid-template-columns:1fr 1fr}section{gap:12px}#photo{width:105px}label{min-width:0}h1{margin-top:19px}}
+</style><header><span>SHIRSHA MITRA &nbsp; / &nbsp; WEB MINING</span><a href="https://github.com/shirsha2002/web-image-retrieval">PROJECT ON GITHUB ↗</a></header>
+<h1>Search by flower photograph</h1>
+<p>Choose a query, then switch models to see how the first results change. A match means the gallery image has the same Oxford category as the query.</p>
+<div class="quick">Try a search
+<button data-query="5458">Sunflower</button><button data-query="5095">Orchid</button><button data-query="7746">Mallow</button><button data-query="6752">Primrose</button></div>
+<nav><label>Test photograph<select id="q"></select></label><label>Model<select id="m"><option value="fusion">CNN + ViT</option><option value="vit">ViT-B/16</option><option value="efficient">EfficientNet-B0</option><option value="resnet">ResNet-50</option><option value="color">RGB histogram</option></select></label><label>Query colors<select id="c"><option value="clean">Original</option><option value="warm">Warm shift</option></select></label><label>Results<select id="k"><option>5</option><option>10</option><option>20</option></select></label><button id="next">Next photo →</button></nav>
+<section><img id="photo" alt="Query"><div><small id="ref"></small><h2 id="title"></h2><strong id="score" aria-live="polite"></strong><div id="metrics"></div></div></section>
+<h2>Nearest images</h2><div id="grid"></div>
+<footer>Shirsha Mitra · <a href="https://www.robots.ox.ac.uk/~vgg/data/flowers/102/">Oxford Flowers 102</a>, Nilsback &amp; Zisserman · 510 held-out queries · 1,020 gallery photos. Rankings were computed offline. The thumbnails are previews. The warm preview approximates the channel adjustment on compressed pixels. No files are uploaded.</footer>
+<script>
+const db=/*RECORDS*/, ranks=/*TOP*/, el=id=>document.getElementById(id);
+const q=el('q'),m=el('m'),k=el('k'),c=el('c');
+db.slice(1020).forEach(([id,n],j)=>q.add(new Option(n+' · '+id,j)));
+function example(id) {
+ q.selectedIndex=db.slice(1020).findIndex(row=>row[0]===id);
+ m.value='fusion'; c.value='clean'; k.value=id==='5095'?'10':'5';render();
+}
+document.querySelectorAll('[data-query]').forEach(b=>b.onclick=()=>example(b.dataset.query));
+function src(i){return 'data:image/jpeg;base64,'+db[i][2]}
+function render(){
+ const i=+q.value, [id,n]=db[1020+i], a=ranks[c.value+'_'+m.value][i].slice(0,+k.value),count=a.filter(j=>db[j][1]===n).length;
+ document.querySelectorAll('[data-query]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.query===id));
+ const photo=el('photo');photo.src=src(1020+i);
+ if(c.value==='warm'){let t=new Image();t.onload=()=>{if(i!==+q.value||c.value!=='warm')return;let z=document.createElement('canvas');z.width=z.height=156;let ctx=z.getContext('2d');ctx.drawImage(t,0,0);let im=ctx.getImageData(0,0,156,156);for(let j=0;j<im.data.length;j+=4){im.data[j]*=1.25;im.data[j+2]*=.75}ctx.putImageData(im,0,0);photo.src=z.toDataURL()};t.src=src(1020+i)}
+ el('ref').textContent='QUERY '+id+' · '+c.options[c.selectedIndex].text;
+ el('title').textContent=n;el('score').textContent=count+' of '+a.length+' match';
+ el('metrics').textContent='Precision '+(count*100/a.length).toFixed(0)+'% · Recall '+count*10+'%';
+ el('grid').innerHTML=a.map((j,h)=>'<figure><img src="'+src(j)+'" alt="'+db[j][1]+'"><figcaption><b class="'+(n===db[j][1]?'':'no')+'">'+(h+1)+' · '+(n===db[j][1]?'Match':'Other')+'</b>'+db[j][1]+'<br><small>Image '+db[j][0]+'</small></figcaption></figure>').join('')
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=render);
+el('next').onclick=()=>{q.selectedIndex=(q.selectedIndex+1)%510;render()};example('5458')
+</script></html>
