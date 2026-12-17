@@ -1,0 +1,1021 @@
+condition,model,label,name,map
+clean,color,1,pink primrose,0.07894013849484177
+clean,color,2,hard-leaved pocket orchid,0.0728096193213202
+clean,color,3,canterbury bells,0.045605912537676326
+clean,color,4,sweet pea,0.01883520210937529
+clean,color,5,english marigold,0.15755587033680732
+clean,color,6,tiger lily,0.026011096484665874
+clean,color,7,moon orchid,0.1164184824270584
+clean,color,8,bird of paradise,0.03617924474308766
+clean,color,9,monkshood,0.13817384991488774
+clean,color,10,globe thistle,0.07787866332002254
+clean,color,11,snapdragon,0.03673613423250006
+clean,color,12,colt's foot,0.14509005884777953
+clean,color,13,king protea,0.09068368449003308
+clean,color,14,spear thistle,0.02601719062825971
+clean,color,15,yellow iris,0.11388270728478093
+clean,color,16,globe-flower,0.05468211223587653
+clean,color,17,purple coneflower,0.06001542042900436
+clean,color,18,peruvian lily,0.05345439151557986
+clean,color,19,balloon flower,0.013878788621775145
+clean,color,20,giant white arum lily,0.07341131439826579
+clean,color,21,fire lily,0.225171932179797
+clean,color,22,pincushion flower,0.038922750773344485
+clean,color,23,fritillary,0.08044642172466096
+clean,color,24,red ginger,0.06349388569540788
+clean,color,25,grape hyacinth,0.06332125462276506
+clean,color,26,corn poppy,0.052383615334479994
+clean,color,27,prince of wales feathers,0.3319510942521361
+clean,color,28,stemless gentian,0.028507212744611387
+clean,color,29,artichoke,0.07927468691472439
+clean,color,30,sweet william,0.026629422671364693
+clean,color,31,carnation,0.034583612626845214
+clean,color,32,garden phlox,0.02523030614066273
+clean,color,33,love in the mist,0.038627422570030524
+clean,color,34,mexican aster,0.036086035466305386
+clean,color,35,alpine sea holly,0.2151628880669838
+clean,color,36,ruby-lipped cattleya,0.03624917114335876
+clean,color,37,cape flower,0.31812082418639975
+clean,color,38,great masterwort,0.06933719530276732
+clean,color,39,siam tulip,0.021632792043924425
+clean,color,40,lenten rose,0.06476234135972322
+clean,color,41,barbeton daisy,0.024138349937369047
+clean,color,42,daffodil,0.05727703388519027
+clean,color,43,sword lily,0.01959177040546648
+clean,color,44,poinsettia,0.04176323110521498
+clean,color,45,bolero deep blue,0.05241880098268389
+clean,color,46,wallflower,0.09857315118113004
+clean,color,47,marigold,0.06927600646818073
+clean,color,48,buttercup,0.11869443465764232
+clean,color,49,oxeye daisy,0.08251453995964136
+clean,color,50,common dandelion,0.12632279288215686
+clean,color,51,petunia,0.109752044905246
+clean,color,52,wild pansy,0.043182031071179273
+clean,color,53,primula,0.04349035037579167
+clean,color,54,sunflower,0.19599558456990054
+clean,color,55,pelargonium,0.34913360775112656
+clean,color,56,bishop of llandaff,0.2744803411423332
+clean,color,57,gaura,0.09027065084085087
+clean,color,58,geranium,0.4460256325310291
+clean,color,59,orange dahlia,0.6142766812053827
+clean,color,60,pink-yellow dahlia?,0.5549633109511957
+clean,color,61,cautleya spicata,0.6057436626579014
+clean,color,62,japanese anemone,0.05667575665246054
+clean,color,63,black-eyed susan,0.2857612985732909
+clean,color,64,silverbush,0.29607861907557176
+clean,color,65,californian poppy,0.07323078465365196
+clean,color,66,osteospermum,0.4416379974898977
+clean,color,67,spring crocus,0.07708855809093687
+clean,color,68,bearded iris,0.025051035053251958
+clean,color,69,windflower,0.07033623504723077
+clean,color,70,tree poppy,0.10622678778698469
+clean,color,71,gazania,0.2634814857203165
+clean,color,72,azalea,0.11355557895752696
+clean,color,73,water lily,0.030240703184260857
+clean,color,74,rose,0.03353573739533413
+clean,color,75,thorn apple,0.041299582947219526
+clean,color,76,morning glory,0.014170650401893404
+clean,color,77,passion flower,0.06169678873731945
+clean,color,78,lotus,0.023190615491018748
+clean,color,79,toad lily,0.10305820536256131
+clean,color,80,anthurium,0.022550829735015
+clean,color,81,frangipani,0.050883908678503634
+clean,color,82,clematis,0.02766385318003044
+clean,color,83,hibiscus,0.016907967963201036
+clean,color,84,columbine,0.03495525500444131
+clean,color,85,desert-rose,0.05194530787420738
+clean,color,86,tree mallow,0.08545835976196467
+clean,color,87,magnolia,0.16066431291307254
+clean,color,88,cyclamen,0.020980856507814737
+clean,color,89,watercress,0.039971628871692734
+clean,color,90,canna lily,0.02943907896949885
+clean,color,91,hippeastrum,0.06531933539916643
+clean,color,92,bee balm,0.07493554544895528
+clean,color,93,ball moss,0.022370716542878387
+clean,color,94,foxglove,0.018317351228774786
+clean,color,95,bougainvillea,0.022386617837821716
+clean,color,96,camellia,0.014702823923927332
+clean,color,97,mallow,0.047266761889325284
+clean,color,98,mexican petunia,0.028908014735094616
+clean,color,99,bromelia,0.03764549761722053
+clean,color,100,blanket flower,0.07866033514426599
+clean,color,101,trumpet creeper,0.06865534323238111
+clean,color,102,blackberry lily,0.07285213097576064
+clean,resnet,1,pink primrose,0.4065677735460461
+clean,resnet,2,hard-leaved pocket orchid,0.7791184476214674
+clean,resnet,3,canterbury bells,0.09039266671708725
+clean,resnet,4,sweet pea,0.22859052396504298
+clean,resnet,5,english marigold,0.5098349278855322
+clean,resnet,6,tiger lily,0.8982716174600724
+clean,resnet,7,moon orchid,0.49151519175923103
+clean,resnet,8,bird of paradise,0.7265454434880371
+clean,resnet,9,monkshood,0.4513458803655664
+clean,resnet,10,globe thistle,0.5532331235760785
+clean,resnet,11,snapdragon,0.16788414308334643
+clean,resnet,12,colt's foot,0.6222900858699282
+clean,resnet,13,king protea,0.499781485745386
+clean,resnet,14,spear thistle,0.6951178694069114
+clean,resnet,15,yellow iris,0.5252717346073077
+clean,resnet,16,globe-flower,0.4201855799410934
+clean,resnet,17,purple coneflower,0.5519426314198057
+clean,resnet,18,peruvian lily,0.34000463140676346
+clean,resnet,19,balloon flower,0.3922679426520456
+clean,resnet,20,giant white arum lily,0.2820945191562675
+clean,resnet,21,fire lily,0.5685609382857985
+clean,resnet,22,pincushion flower,0.6622464436929242
+clean,resnet,23,fritillary,0.7257905648837388
+clean,resnet,24,red ginger,0.5406572208827003
+clean,resnet,25,grape hyacinth,0.5384972891718426
+clean,resnet,26,corn poppy,0.5218659702555977
+clean,resnet,27,prince of wales feathers,0.6417108986796485
+clean,resnet,28,stemless gentian,0.18323157936559115
+clean,resnet,29,artichoke,0.8977868155236577
+clean,resnet,30,sweet william,0.2647838436715956
+clean,resnet,31,carnation,0.21367832632463207
+clean,resnet,32,garden phlox,0.12663048062690135
+clean,resnet,33,love in the mist,0.4534625957100338
+clean,resnet,34,mexican aster,0.4320612450818048
+clean,resnet,35,alpine sea holly,0.5778204003416911
+clean,resnet,36,ruby-lipped cattleya,0.3856689167384705
+clean,resnet,37,cape flower,0.8205894755497292
+clean,resnet,38,great masterwort,0.39926186068317115
+clean,resnet,39,siam tulip,0.20627956304065495
+clean,resnet,40,lenten rose,0.3120919152045833
+clean,resnet,41,barbeton daisy,0.5537323012235786
+clean,resnet,42,daffodil,0.340354372486972
+clean,resnet,43,sword lily,0.10481362786305906
+clean,resnet,44,poinsettia,0.1264448690053319
+clean,resnet,45,bolero deep blue,0.19950516783692804
+clean,resnet,46,wallflower,0.36559134161410745
+clean,resnet,47,marigold,0.7660433394760113
+clean,resnet,48,buttercup,0.5135962404452453
+clean,resnet,49,oxeye daisy,0.7944911190210678
+clean,resnet,50,common dandelion,0.671697488720525
+clean,resnet,51,petunia,0.24339116973910535
+clean,resnet,52,wild pansy,0.1972527077799882
+clean,resnet,53,primula,0.1530412771279006
+clean,resnet,54,sunflower,0.3106849698584976
+clean,resnet,55,pelargonium,0.5755233076950661
+clean,resnet,56,bishop of llandaff,0.9605716486902928
+clean,resnet,57,gaura,0.31260809410656515
+clean,resnet,58,geranium,0.9846666666666668
+clean,resnet,59,orange dahlia,0.7171911210323316
+clean,resnet,60,pink-yellow dahlia?,0.9366156076465675
+clean,resnet,61,cautleya spicata,0.9174880732031763
+clean,resnet,62,japanese anemone,0.2808109629523645
+clean,resnet,63,black-eyed susan,0.6734858647178924
+clean,resnet,64,silverbush,0.9726818181818182
+clean,resnet,65,californian poppy,0.5019142494085715
+clean,resnet,66,osteospermum,0.9930303030303032
+clean,resnet,67,spring crocus,0.06460284654683188
+clean,resnet,68,bearded iris,0.182892061766932
+clean,resnet,69,windflower,0.6829503238899127
+clean,resnet,70,tree poppy,0.5443761114439509
+clean,resnet,71,gazania,0.47556832065323434
+clean,resnet,72,azalea,0.27330225721783874
+clean,resnet,73,water lily,0.5395537036818844
+clean,resnet,74,rose,0.1292603013017922
+clean,resnet,75,thorn apple,0.5060815003510595
+clean,resnet,76,morning glory,0.16801631970586356
+clean,resnet,77,passion flower,0.4846540352739991
+clean,resnet,78,lotus,0.3541603265755947
+clean,resnet,79,toad lily,0.5875366029176796
+clean,resnet,80,anthurium,0.2707095040762012
+clean,resnet,81,frangipani,0.5274513546783295
+clean,resnet,82,clematis,0.18339165381014902
+clean,resnet,83,hibiscus,0.39092003447119505
+clean,resnet,84,columbine,0.15626108598543764
+clean,resnet,85,desert-rose,0.17084375866916374
+clean,resnet,86,tree mallow,0.7399166986831374
+clean,resnet,87,magnolia,0.2759078049397621
+clean,resnet,88,cyclamen,0.32160275443886804
+clean,resnet,89,watercress,0.2668272036196896
+clean,resnet,90,canna lily,0.2502652039686047
+clean,resnet,91,hippeastrum,0.297335158192093
+clean,resnet,92,bee balm,0.5276634273994774
+clean,resnet,93,ball moss,0.3305185695747593
+clean,resnet,94,foxglove,0.3443717720327701
+clean,resnet,95,bougainvillea,0.1402876072567924
+clean,resnet,96,camellia,0.1535055153808617
+clean,resnet,97,mallow,0.047664987642990216
+clean,resnet,98,mexican petunia,0.21197022793731485
+clean,resnet,99,bromelia,0.9048552935394367
+clean,resnet,100,blanket flower,0.6672513563858187
+clean,resnet,101,trumpet creeper,0.05674693406343514
+clean,resnet,102,blackberry lily,0.6431158202709818
+clean,efficient,1,pink primrose,0.5988515477873817
+clean,efficient,2,hard-leaved pocket orchid,0.7806067990297498
+clean,efficient,3,canterbury bells,0.15334242600534703
+clean,efficient,4,sweet pea,0.3932345774444125
+clean,efficient,5,english marigold,0.5721127733355511
+clean,efficient,6,tiger lily,0.9008954748954748
+clean,efficient,7,moon orchid,0.481539565553888
+clean,efficient,8,bird of paradise,0.8974373257608173
+clean,efficient,9,monkshood,0.4615425637104547
+clean,efficient,10,globe thistle,0.7413728866163076
+clean,efficient,11,snapdragon,0.20610792740856584
+clean,efficient,12,colt's foot,0.7085428389109183
+clean,efficient,13,king protea,0.7507967107529909
+clean,efficient,14,spear thistle,0.6626579022931678
+clean,efficient,15,yellow iris,0.5557911614727226
+clean,efficient,16,globe-flower,0.6573115466763225
+clean,efficient,17,purple coneflower,0.4706389902311933
+clean,efficient,18,peruvian lily,0.3652486420888648
+clean,efficient,19,balloon flower,0.38787559947306577
+clean,efficient,20,giant white arum lily,0.444057948987151
+clean,efficient,21,fire lily,0.6238563896749872
+clean,efficient,22,pincushion flower,0.6596654410250545
+clean,efficient,23,fritillary,0.7990746894977918
+clean,efficient,24,red ginger,0.6598181544546458
+clean,efficient,25,grape hyacinth,0.6013575274946451
+clean,efficient,26,corn poppy,0.6449807145835721
+clean,efficient,27,prince of wales feathers,0.7008993712926221
+clean,efficient,28,stemless gentian,0.4527874438455057
+clean,efficient,29,artichoke,0.8764018106076931
+clean,efficient,30,sweet william,0.34100671904081375
+clean,efficient,31,carnation,0.297503543870347
+clean,efficient,32,garden phlox,0.22381419983663955
+clean,efficient,33,love in the mist,0.6165541708580112
+clean,efficient,34,mexican aster,0.317256868655501
+clean,efficient,35,alpine sea holly,0.5820973834891617
+clean,efficient,36,ruby-lipped cattleya,0.3716780488164127
+clean,efficient,37,cape flower,0.8817867620083474
+clean,efficient,38,great masterwort,0.5687584273668908
+clean,efficient,39,siam tulip,0.2558849160274504
+clean,efficient,40,lenten rose,0.4060373234110197
+clean,efficient,41,barbeton daisy,0.7351978473023365
+clean,efficient,42,daffodil,0.24456873431502563
+clean,efficient,43,sword lily,0.09149667459545414
+clean,efficient,44,poinsettia,0.5736452829727575
+clean,efficient,45,bolero deep blue,0.22283421977433263
+clean,efficient,46,wallflower,0.3335375299621538
+clean,efficient,47,marigold,0.853759750111186
+clean,efficient,48,buttercup,0.3562081993081779
+clean,efficient,49,oxeye daisy,0.8356745182921653
+clean,efficient,50,common dandelion,0.6384019051300761
+clean,efficient,51,petunia,0.28342078533985066
+clean,efficient,52,wild pansy,0.4107354406826985
+clean,efficient,53,primula,0.2684592272886326
+clean,efficient,54,sunflower,0.43161974409519227
+clean,efficient,55,pelargonium,0.46273461924227466
+clean,efficient,56,bishop of llandaff,0.9318482760872403
+clean,efficient,57,gaura,0.546587580614083
+clean,efficient,58,geranium,0.9838461538461539
+clean,efficient,59,orange dahlia,0.7885934916307799
+clean,efficient,60,pink-yellow dahlia?,0.9695036630036629
+clean,efficient,61,cautleya spicata,0.9360997890997892
+clean,efficient,62,japanese anemone,0.23205116952771232
+clean,efficient,63,black-eyed susan,0.7770449176737046
+clean,efficient,64,silverbush,0.9948484848484849
+clean,efficient,65,californian poppy,0.5496058983566594
+clean,efficient,66,osteospermum,0.9664820734820735
+clean,efficient,67,spring crocus,0.08592775297037075
+clean,efficient,68,bearded iris,0.22822498802457494
+clean,efficient,69,windflower,0.9487117794486215
+clean,efficient,70,tree poppy,0.728549285997651
+clean,efficient,71,gazania,0.42838390077017313
+clean,efficient,72,azalea,0.2870375076053814
+clean,efficient,73,water lily,0.35729561708790714
+clean,efficient,74,rose,0.16543467639145706
+clean,efficient,75,thorn apple,0.5190097630388828
+clean,efficient,76,morning glory,0.21567262410069882
+clean,efficient,77,passion flower,0.7483777716258535
+clean,efficient,78,lotus,0.36141638860558845
+clean,efficient,79,toad lily,0.6072046546815458
+clean,efficient,80,anthurium,0.42152666763022406
+clean,efficient,81,frangipani,0.5750787684162055
+clean,efficient,82,clematis,0.211463584382183
+clean,efficient,83,hibiscus,0.35369503088271737
+clean,efficient,84,columbine,0.3625545003235067
+clean,efficient,85,desert-rose,0.3191136041879198
+clean,efficient,86,tree mallow,0.6606729443778019
+clean,efficient,87,magnolia,0.273408324120948
+clean,efficient,88,cyclamen,0.16130292403764385
+clean,efficient,89,watercress,0.2290221309185402
+clean,efficient,90,canna lily,0.31661699760947276
+clean,efficient,91,hippeastrum,0.47373628483987246
+clean,efficient,92,bee balm,0.5171420150413834
+clean,efficient,93,ball moss,0.5556809243215308
+clean,efficient,94,foxglove,0.4729428568174943
+clean,efficient,95,bougainvillea,0.1981487480791349
+clean,efficient,96,camellia,0.16272314104737257
+clean,efficient,97,mallow,0.10799314140728626
+clean,efficient,98,mexican petunia,0.20305079507009474
+clean,efficient,99,bromelia,0.5123228774347846
+clean,efficient,100,blanket flower,0.6293311510502856
+clean,efficient,101,trumpet creeper,0.2022325524699215
+clean,efficient,102,blackberry lily,0.7269174319812525
+clean,vit,1,pink primrose,0.3633209170720849
+clean,vit,2,hard-leaved pocket orchid,0.43097620562236527
+clean,vit,3,canterbury bells,0.08603678742959575
+clean,vit,4,sweet pea,0.31342771806834
+clean,vit,5,english marigold,0.5504154759683059
+clean,vit,6,tiger lily,0.7072941053489041
+clean,vit,7,moon orchid,0.4396501956141389
+clean,vit,8,bird of paradise,0.750275744598941
+clean,vit,9,monkshood,0.33636958181544724
+clean,vit,10,globe thistle,0.31848767608996925
+clean,vit,11,snapdragon,0.08346686365275918
+clean,vit,12,colt's foot,0.5310595526157955
+clean,vit,13,king protea,0.6018951569368947
+clean,vit,14,spear thistle,0.9156300453932034
+clean,vit,15,yellow iris,0.5946551843751451
+clean,vit,16,globe-flower,0.28059585903130174
+clean,vit,17,purple coneflower,0.4420249973200641
+clean,vit,18,peruvian lily,0.17836179715022102
+clean,vit,19,balloon flower,0.24921453550864073
+clean,vit,20,giant white arum lily,0.23962358619681687
+clean,vit,21,fire lily,0.5201569380861283
+clean,vit,22,pincushion flower,0.7005090880014675
+clean,vit,23,fritillary,0.7509135329865289
+clean,vit,24,red ginger,0.6095171056258175
+clean,vit,25,grape hyacinth,0.36022314851260806
+clean,vit,26,corn poppy,0.2765698508395814
+clean,vit,27,prince of wales feathers,0.4976130612741467
+clean,vit,28,stemless gentian,0.17850084314978906
+clean,vit,29,artichoke,0.8990361295051699
+clean,vit,30,sweet william,0.20945835266834462
+clean,vit,31,carnation,0.0877092056762018
+clean,vit,32,garden phlox,0.15202779668291683
+clean,vit,33,love in the mist,0.3046088869701581
+clean,vit,34,mexican aster,0.49723348152144703
+clean,vit,35,alpine sea holly,0.4854355469776578
+clean,vit,36,ruby-lipped cattleya,0.23319982080105225
+clean,vit,37,cape flower,0.8951083833401607
+clean,vit,38,great masterwort,0.5084886187979608
+clean,vit,39,siam tulip,0.12492706736478823
+clean,vit,40,lenten rose,0.28386698930723286
+clean,vit,41,barbeton daisy,0.5177476142292938
+clean,vit,42,daffodil,0.22700341086187006
+clean,vit,43,sword lily,0.09507322431846096
+clean,vit,44,poinsettia,0.21600981858405627
+clean,vit,45,bolero deep blue,0.17680147983176014
+clean,vit,46,wallflower,0.4803286511471387
+clean,vit,47,marigold,0.6467913436420578
+clean,vit,48,buttercup,0.35299534987699666
+clean,vit,49,oxeye daisy,0.9260005827505827
+clean,vit,50,common dandelion,0.6461403694457023
+clean,vit,51,petunia,0.152751077217064
+clean,vit,52,wild pansy,0.5374341972535505
+clean,vit,53,primula,0.20387741889114358
+clean,vit,54,sunflower,0.37239349815058315
+clean,vit,55,pelargonium,0.3466715671265697
+clean,vit,56,bishop of llandaff,0.8375895049866188
+clean,vit,57,gaura,0.34129073013875805
+clean,vit,58,geranium,0.9966666666666667
+clean,vit,59,orange dahlia,0.7792421002137134
+clean,vit,60,pink-yellow dahlia?,0.9420101010101011
+clean,vit,61,cautleya spicata,0.9388010878010877
+clean,vit,62,japanese anemone,0.35982786531728445
+clean,vit,63,black-eyed susan,0.8941216588708848
+clean,vit,64,silverbush,0.9858333333333335
+clean,vit,65,californian poppy,0.5023289119701967
+clean,vit,66,osteospermum,0.918584249084249
+clean,vit,67,spring crocus,0.11625309172901761
+clean,vit,68,bearded iris,0.19867094958103731
+clean,vit,69,windflower,0.7599430822494018
+clean,vit,70,tree poppy,0.4343471636721368
+clean,vit,71,gazania,0.47550629495715624
+clean,vit,72,azalea,0.2382866650908821
+clean,vit,73,water lily,0.39405043666095446
+clean,vit,74,rose,0.20998024926899922
+clean,vit,75,thorn apple,0.17288802908553952
+clean,vit,76,morning glory,0.2552752812229611
+clean,vit,77,passion flower,0.3506979235941281
+clean,vit,78,lotus,0.33500457800955635
+clean,vit,79,toad lily,0.5106615600446005
+clean,vit,80,anthurium,0.3269259782114083
+clean,vit,81,frangipani,0.3866955888019389
+clean,vit,82,clematis,0.12010912741549458
+clean,vit,83,hibiscus,0.22905654686631022
+clean,vit,84,columbine,0.2530305964780163
+clean,vit,85,desert-rose,0.24407192003268663
+clean,vit,86,tree mallow,0.4633169872389928
+clean,vit,87,magnolia,0.3421183591702349
+clean,vit,88,cyclamen,0.060204071581726006
+clean,vit,89,watercress,0.39570980432669167
+clean,vit,90,canna lily,0.2276512483303267
+clean,vit,91,hippeastrum,0.32048551967585637
+clean,vit,92,bee balm,0.3763161796433344
+clean,vit,93,ball moss,0.4376090904449358
+clean,vit,94,foxglove,0.2529666330443174
+clean,vit,95,bougainvillea,0.08042325451027965
+clean,vit,96,camellia,0.07166427317071349
+clean,vit,97,mallow,0.04735929609960578
+clean,vit,98,mexican petunia,0.2716016379159121
+clean,vit,99,bromelia,0.6059643635644542
+clean,vit,100,blanket flower,0.3624965782026693
+clean,vit,101,trumpet creeper,0.13528775799119006
+clean,vit,102,blackberry lily,0.5392144624343822
+clean,fusion,1,pink primrose,0.6559709068811082
+clean,fusion,2,hard-leaved pocket orchid,0.7441128091119193
+clean,fusion,3,canterbury bells,0.16199315268346756
+clean,fusion,4,sweet pea,0.4351197456469106
+clean,fusion,5,english marigold,0.5907637699888821
+clean,fusion,6,tiger lily,0.9013768598551207
+clean,fusion,7,moon orchid,0.5272475896764568
+clean,fusion,8,bird of paradise,0.9018159424554775
+clean,fusion,9,monkshood,0.5199226085468496
+clean,fusion,10,globe thistle,0.6679843448412986
+clean,fusion,11,snapdragon,0.20230003860213835
+clean,fusion,12,colt's foot,0.7010792750555366
+clean,fusion,13,king protea,0.767469648782353
+clean,fusion,14,spear thistle,0.7824081491015129
+clean,fusion,15,yellow iris,0.6302054088798372
+clean,fusion,16,globe-flower,0.6468890443159261
+clean,fusion,17,purple coneflower,0.4991455289487076
+clean,fusion,18,peruvian lily,0.4091094981985455
+clean,fusion,19,balloon flower,0.4257256147222141
+clean,fusion,20,giant white arum lily,0.4592324032262448
+clean,fusion,21,fire lily,0.6882436929692866
+clean,fusion,22,pincushion flower,0.7497391410077643
+clean,fusion,23,fritillary,0.8071706646377844
+clean,fusion,24,red ginger,0.7231121145727457
+clean,fusion,25,grape hyacinth,0.5686845595421419
+clean,fusion,26,corn poppy,0.612819307387069
+clean,fusion,27,prince of wales feathers,0.6733216320419646
+clean,fusion,28,stemless gentian,0.4330743631652509
+clean,fusion,29,artichoke,0.9190659879336351
+clean,fusion,30,sweet william,0.3382763443506633
+clean,fusion,31,carnation,0.20023070986845615
+clean,fusion,32,garden phlox,0.22678563439043806
+clean,fusion,33,love in the mist,0.6037368660836376
+clean,fusion,34,mexican aster,0.4218813590716902
+clean,fusion,35,alpine sea holly,0.619842150961746
+clean,fusion,36,ruby-lipped cattleya,0.3896439880801562
+clean,fusion,37,cape flower,0.93345781995782
+clean,fusion,38,great masterwort,0.6223104656219223
+clean,fusion,39,siam tulip,0.2860884406571554
+clean,fusion,40,lenten rose,0.4583498258148714
+clean,fusion,41,barbeton daisy,0.7721532850435613
+clean,fusion,42,daffodil,0.28159989666628643
+clean,fusion,43,sword lily,0.12242793105648478
+clean,fusion,44,poinsettia,0.5574696859959536
+clean,fusion,45,bolero deep blue,0.2380775903185576
+clean,fusion,46,wallflower,0.4432406400384131
+clean,fusion,47,marigold,0.8347503839960362
+clean,fusion,48,buttercup,0.3922321382952645
+clean,fusion,49,oxeye daisy,0.8819125035287939
+clean,fusion,50,common dandelion,0.7032077782066339
+clean,fusion,51,petunia,0.24400841907974077
+clean,fusion,52,wild pansy,0.5320278932255028
+clean,fusion,53,primula,0.2818914117755003
+clean,fusion,54,sunflower,0.48145282847528914
+clean,fusion,55,pelargonium,0.4584410624469413
+clean,fusion,56,bishop of llandaff,0.969041181041181
+clean,fusion,57,gaura,0.5129628018328387
+clean,fusion,58,geranium,0.989090909090909
+clean,fusion,59,orange dahlia,0.8628916769416769
+clean,fusion,60,pink-yellow dahlia?,0.9896969696969699
+clean,fusion,61,cautleya spicata,0.9684256854256855
+clean,fusion,62,japanese anemone,0.3224698827508427
+clean,fusion,63,black-eyed susan,0.8302409270233403
+clean,fusion,64,silverbush,0.9981818181818183
+clean,fusion,65,californian poppy,0.5630414217805556
+clean,fusion,66,osteospermum,0.9637006327006328
+clean,fusion,67,spring crocus,0.12257841409444792
+clean,fusion,68,bearded iris,0.25705572607182264
+clean,fusion,69,windflower,0.9424780219780219
+clean,fusion,70,tree poppy,0.708546691328124
+clean,fusion,71,gazania,0.44707898395622203
+clean,fusion,72,azalea,0.2942415530600209
+clean,fusion,73,water lily,0.4320314601402929
+clean,fusion,74,rose,0.19177062719315577
+clean,fusion,75,thorn apple,0.45456730144351204
+clean,fusion,76,morning glory,0.28573426769228405
+clean,fusion,77,passion flower,0.7379263790216178
+clean,fusion,78,lotus,0.42622812580852854
+clean,fusion,79,toad lily,0.641555466584377
+clean,fusion,80,anthurium,0.4422613216747709
+clean,fusion,81,frangipani,0.6162866880320677
+clean,fusion,82,clematis,0.2260134068966487
+clean,fusion,83,hibiscus,0.3387734128100735
+clean,fusion,84,columbine,0.44720616560271365
+clean,fusion,85,desert-rose,0.37809490304528287
+clean,fusion,86,tree mallow,0.6675605254087994
+clean,fusion,87,magnolia,0.3399036677997095
+clean,fusion,88,cyclamen,0.135802283096512
+clean,fusion,89,watercress,0.3199677138335589
+clean,fusion,90,canna lily,0.34689396612677514
+clean,fusion,91,hippeastrum,0.5055588936116059
+clean,fusion,92,bee balm,0.5171516858879277
+clean,fusion,93,ball moss,0.5986149615320084
+clean,fusion,94,foxglove,0.5099613757249801
+clean,fusion,95,bougainvillea,0.16685578476102741
+clean,fusion,96,camellia,0.16517915516829662
+clean,fusion,97,mallow,0.11817623863555374
+clean,fusion,98,mexican petunia,0.2677389456024549
+clean,fusion,99,bromelia,0.6324225946805764
+clean,fusion,100,blanket flower,0.5954810472555317
+clean,fusion,101,trumpet creeper,0.20398624399024817
+clean,fusion,102,blackberry lily,0.7695732970437194
+warm,color,1,pink primrose,0.014491133320806593
+warm,color,2,hard-leaved pocket orchid,0.04308067361405442
+warm,color,3,canterbury bells,0.010961746506095594
+warm,color,4,sweet pea,0.01158549845490223
+warm,color,5,english marigold,0.18321637359687123
+warm,color,6,tiger lily,0.03295338744085638
+warm,color,7,moon orchid,0.018410434348263265
+warm,color,8,bird of paradise,0.021384510802395125
+warm,color,9,monkshood,0.02407043919743166
+warm,color,10,globe thistle,0.015399680391028209
+warm,color,11,snapdragon,0.02272745356204431
+warm,color,12,colt's foot,0.1506996295518739
+warm,color,13,king protea,0.01821472173780467
+warm,color,14,spear thistle,0.013492678060779268
+warm,color,15,yellow iris,0.049248935421000055
+warm,color,16,globe-flower,0.049464945082176096
+warm,color,17,purple coneflower,0.021513683581792724
+warm,color,18,peruvian lily,0.02579398242990234
+warm,color,19,balloon flower,0.007371847346224461
+warm,color,20,giant white arum lily,0.0189716627356792
+warm,color,21,fire lily,0.21694893773550578
+warm,color,22,pincushion flower,0.021769078396213344
+warm,color,23,fritillary,0.015063149205590801
+warm,color,24,red ginger,0.03784272485782489
+warm,color,25,grape hyacinth,0.013121218949094899
+warm,color,26,corn poppy,0.19606886515296013
+warm,color,27,prince of wales feathers,0.12656619681216158
+warm,color,28,stemless gentian,0.039022486645246
+warm,color,29,artichoke,0.016300826744214764
+warm,color,30,sweet william,0.0360316676057159
+warm,color,31,carnation,0.06738008028253067
+warm,color,32,garden phlox,0.010819677004864817
+warm,color,33,love in the mist,0.014823017648482272
+warm,color,34,mexican aster,0.009255475887374687
+warm,color,35,alpine sea holly,0.04167004457359561
+warm,color,36,ruby-lipped cattleya,0.025047801439070753
+warm,color,37,cape flower,0.02564568231046921
+warm,color,38,great masterwort,0.01651235483510459
+warm,color,39,siam tulip,0.043862535529732335
+warm,color,40,lenten rose,0.0735183663915706
+warm,color,41,barbeton daisy,0.016943716865655295
+warm,color,42,daffodil,0.01980679040863597
+warm,color,43,sword lily,0.03801827820420415
+warm,color,44,poinsettia,0.023639153563458082
+warm,color,45,bolero deep blue,0.012616103755498459
+warm,color,46,wallflower,0.08734589552643796
+warm,color,47,marigold,0.08020402922165897
+warm,color,48,buttercup,0.11059088119778109
+warm,color,49,oxeye daisy,0.017720168794342538
+warm,color,50,common dandelion,0.062240364955514216
+warm,color,51,petunia,0.02442387667889153
+warm,color,52,wild pansy,0.01051847327962081
+warm,color,53,primula,0.010671519712088096
+warm,color,54,sunflower,0.11386792527387728
+warm,color,55,pelargonium,0.09029568423326674
+warm,color,56,bishop of llandaff,0.130622449558619
+warm,color,57,gaura,0.0648016637241977
+warm,color,58,geranium,0.07935201887136019
+warm,color,59,orange dahlia,0.10161715963578052
+warm,color,60,pink-yellow dahlia?,0.15870280404662013
+warm,color,61,cautleya spicata,0.09274440129387418
+warm,color,62,japanese anemone,0.011962549881860195
+warm,color,63,black-eyed susan,0.294821031771833
+warm,color,64,silverbush,0.04061652875903553
+warm,color,65,californian poppy,0.07159526080014886
+warm,color,66,osteospermum,0.00864074713742399
+warm,color,67,spring crocus,0.012979803596854597
+warm,color,68,bearded iris,0.019700368360394925
+warm,color,69,windflower,0.011845687213458739
+warm,color,70,tree poppy,0.01314173766077085
+warm,color,71,gazania,0.1448444490157268
+warm,color,72,azalea,0.010907514015351004
+warm,color,73,water lily,0.01857902861915109
+warm,color,74,rose,0.03888652269711247
+warm,color,75,thorn apple,0.022195814386285383
+warm,color,76,morning glory,0.009183216350591324
+warm,color,77,passion flower,0.03513606613465657
+warm,color,78,lotus,0.015116917918666484
+warm,color,79,toad lily,0.04398396799007057
+warm,color,80,anthurium,0.026028984076298563
+warm,color,81,frangipani,0.026199162813246395
+warm,color,82,clematis,0.010923609566628582
+warm,color,83,hibiscus,0.021826053581866556
+warm,color,84,columbine,0.015277020361421183
+warm,color,85,desert-rose,0.01842573802318736
+warm,color,86,tree mallow,0.03685984239295406
+warm,color,87,magnolia,0.017448930430860744
+warm,color,88,cyclamen,0.015780953411206885
+warm,color,89,watercress,0.04602468538719305
+warm,color,90,canna lily,0.016225750581336285
+warm,color,91,hippeastrum,0.013975317322780007
+warm,color,92,bee balm,0.01660813086458548
+warm,color,93,ball moss,0.02138523491810793
+warm,color,94,foxglove,0.014220009792157696
+warm,color,95,bougainvillea,0.02178150641966259
+warm,color,96,camellia,0.011866153334380588
+warm,color,97,mallow,0.03516195997865042
+warm,color,98,mexican petunia,0.010487945609491359
+warm,color,99,bromelia,0.08124922646069935
+warm,color,100,blanket flower,0.052288950147738086
+warm,color,101,trumpet creeper,0.07138148414310264
+warm,color,102,blackberry lily,0.12544385314761924
+warm,resnet,1,pink primrose,0.18705522396957713
+warm,resnet,2,hard-leaved pocket orchid,0.8321435280828154
+warm,resnet,3,canterbury bells,0.05631201792880539
+warm,resnet,4,sweet pea,0.22847137922369756
+warm,resnet,5,english marigold,0.6323669588060399
+warm,resnet,6,tiger lily,0.8547393005721744
+warm,resnet,7,moon orchid,0.5007338065949297
+warm,resnet,8,bird of paradise,0.6308207783692159
+warm,resnet,9,monkshood,0.4055559147194364
+warm,resnet,10,globe thistle,0.6681684439638673
+warm,resnet,11,snapdragon,0.10258604200039967
+warm,resnet,12,colt's foot,0.48576506856915175
+warm,resnet,13,king protea,0.4494133199366053
+warm,resnet,14,spear thistle,0.747634710395315
+warm,resnet,15,yellow iris,0.3266345490490318
+warm,resnet,16,globe-flower,0.3151479787193541
+warm,resnet,17,purple coneflower,0.4801751562664903
+warm,resnet,18,peruvian lily,0.37469224674862545
+warm,resnet,19,balloon flower,0.49857734607486404
+warm,resnet,20,giant white arum lily,0.21715617003906176
+warm,resnet,21,fire lily,0.5855882359359929
+warm,resnet,22,pincushion flower,0.5623159916601187
+warm,resnet,23,fritillary,0.7274135923144636
+warm,resnet,24,red ginger,0.4992350499617107
+warm,resnet,25,grape hyacinth,0.4350512463593539
+warm,resnet,26,corn poppy,0.510488095003162
+warm,resnet,27,prince of wales feathers,0.7050531253324149
+warm,resnet,28,stemless gentian,0.1774597275711914
+warm,resnet,29,artichoke,0.7779345089035491
+warm,resnet,30,sweet william,0.3128934719001687
+warm,resnet,31,carnation,0.2111278882485777
+warm,resnet,32,garden phlox,0.08983194253196618
+warm,resnet,33,love in the mist,0.5054825191152164
+warm,resnet,34,mexican aster,0.45147778891630547
+warm,resnet,35,alpine sea holly,0.48990233472431044
+warm,resnet,36,ruby-lipped cattleya,0.4999113261389125
+warm,resnet,37,cape flower,0.8099602404912002
+warm,resnet,38,great masterwort,0.3497001202553315
+warm,resnet,39,siam tulip,0.21244438253597303
+warm,resnet,40,lenten rose,0.25375163560321234
+warm,resnet,41,barbeton daisy,0.5902084001107222
+warm,resnet,42,daffodil,0.2654575728122611
+warm,resnet,43,sword lily,0.16447010832468137
+warm,resnet,44,poinsettia,0.1538780693492689
+warm,resnet,45,bolero deep blue,0.2624642878123982
+warm,resnet,46,wallflower,0.3129936871096226
+warm,resnet,47,marigold,0.8174475653417751
+warm,resnet,48,buttercup,0.47196062478048245
+warm,resnet,49,oxeye daisy,0.2858915777972291
+warm,resnet,50,common dandelion,0.652638955474613
+warm,resnet,51,petunia,0.21346010918600317
+warm,resnet,52,wild pansy,0.17574435511806907
+warm,resnet,53,primula,0.11611921933855332
+warm,resnet,54,sunflower,0.27981503550827896
+warm,resnet,55,pelargonium,0.5633021762773079
+warm,resnet,56,bishop of llandaff,0.9662491582491584
+warm,resnet,57,gaura,0.39174108625630777
+warm,resnet,58,geranium,0.9800357781753132
+warm,resnet,59,orange dahlia,0.7102690385507049
+warm,resnet,60,pink-yellow dahlia?,0.6798894493898598
+warm,resnet,61,cautleya spicata,0.8635956656077379
+warm,resnet,62,japanese anemone,0.23985032319938435
+warm,resnet,63,black-eyed susan,0.6475664272901879
+warm,resnet,64,silverbush,0.8521473587560788
+warm,resnet,65,californian poppy,0.48541050700162136
+warm,resnet,66,osteospermum,0.9631731601731601
+warm,resnet,67,spring crocus,0.05072561748526703
+warm,resnet,68,bearded iris,0.2311127988256522
+warm,resnet,69,windflower,0.406019771891488
+warm,resnet,70,tree poppy,0.4099390023003996
+warm,resnet,71,gazania,0.34964463705145804
+warm,resnet,72,azalea,0.21515765431301076
+warm,resnet,73,water lily,0.5221447577153887
+warm,resnet,74,rose,0.1284553697915094
+warm,resnet,75,thorn apple,0.5167355096223922
+warm,resnet,76,morning glory,0.156726739358248
+warm,resnet,77,passion flower,0.48006429503423476
+warm,resnet,78,lotus,0.35397388056360996
+warm,resnet,79,toad lily,0.5487642678917937
+warm,resnet,80,anthurium,0.2247003019986927
+warm,resnet,81,frangipani,0.4719395068107907
+warm,resnet,82,clematis,0.14550134002558926
+warm,resnet,83,hibiscus,0.43433189332624805
+warm,resnet,84,columbine,0.10756993587659544
+warm,resnet,85,desert-rose,0.198900214193907
+warm,resnet,86,tree mallow,0.7833189615504077
+warm,resnet,87,magnolia,0.24405592681223767
+warm,resnet,88,cyclamen,0.39252949868713216
+warm,resnet,89,watercress,0.2635892758249497
+warm,resnet,90,canna lily,0.22137471668029002
+warm,resnet,91,hippeastrum,0.2927371291618551
+warm,resnet,92,bee balm,0.5652071293542944
+warm,resnet,93,ball moss,0.30761734638031923
+warm,resnet,94,foxglove,0.24063849721304517
+warm,resnet,95,bougainvillea,0.10976728725349486
+warm,resnet,96,camellia,0.13578028925748228
+warm,resnet,97,mallow,0.0448053236593335
+warm,resnet,98,mexican petunia,0.13792626527071533
+warm,resnet,99,bromelia,0.9591565656565656
+warm,resnet,100,blanket flower,0.564768124374949
+warm,resnet,101,trumpet creeper,0.04212549356215961
+warm,resnet,102,blackberry lily,0.5547009884061375
+warm,efficient,1,pink primrose,0.4919919013978726
+warm,efficient,2,hard-leaved pocket orchid,0.8985747389865036
+warm,efficient,3,canterbury bells,0.1490569064356158
+warm,efficient,4,sweet pea,0.30608537235831357
+warm,efficient,5,english marigold,0.6124697840980193
+warm,efficient,6,tiger lily,0.8605119996962103
+warm,efficient,7,moon orchid,0.42356101187004924
+warm,efficient,8,bird of paradise,0.87142451992452
+warm,efficient,9,monkshood,0.486731552005044
+warm,efficient,10,globe thistle,0.7802277801032099
+warm,efficient,11,snapdragon,0.1974019638129096
+warm,efficient,12,colt's foot,0.6391506807562191
+warm,efficient,13,king protea,0.7081401735211853
+warm,efficient,14,spear thistle,0.7032668172815881
+warm,efficient,15,yellow iris,0.4616995348787863
+warm,efficient,16,globe-flower,0.567380613686011
+warm,efficient,17,purple coneflower,0.47243205883489797
+warm,efficient,18,peruvian lily,0.30350662129872746
+warm,efficient,19,balloon flower,0.39977176416655485
+warm,efficient,20,giant white arum lily,0.38092718750537347
+warm,efficient,21,fire lily,0.6281521757614178
+warm,efficient,22,pincushion flower,0.5450604257610459
+warm,efficient,23,fritillary,0.8033380318351734
+warm,efficient,24,red ginger,0.6504965385532201
+warm,efficient,25,grape hyacinth,0.6285792781600421
+warm,efficient,26,corn poppy,0.6107985959423664
+warm,efficient,27,prince of wales feathers,0.6882806650824695
+warm,efficient,28,stemless gentian,0.39849217631047795
+warm,efficient,29,artichoke,0.8536409103452447
+warm,efficient,30,sweet william,0.35066272762662554
+warm,efficient,31,carnation,0.31737270319456207
+warm,efficient,32,garden phlox,0.21504664185629618
+warm,efficient,33,love in the mist,0.6270125978165219
+warm,efficient,34,mexican aster,0.35126239273368515
+warm,efficient,35,alpine sea holly,0.5198011811315965
+warm,efficient,36,ruby-lipped cattleya,0.41278854786156616
+warm,efficient,37,cape flower,0.8526850880109048
+warm,efficient,38,great masterwort,0.40339665454508983
+warm,efficient,39,siam tulip,0.24319002342058652
+warm,efficient,40,lenten rose,0.35390704303475296
+warm,efficient,41,barbeton daisy,0.731184364697872
+warm,efficient,42,daffodil,0.25814063150711664
+warm,efficient,43,sword lily,0.13793889864656145
+warm,efficient,44,poinsettia,0.6048625311328786
+warm,efficient,45,bolero deep blue,0.2365712393131254
+warm,efficient,46,wallflower,0.3978706248900713
+warm,efficient,47,marigold,0.8742409101571663
+warm,efficient,48,buttercup,0.32971631384156436
+warm,efficient,49,oxeye daisy,0.7684966997272987
+warm,efficient,50,common dandelion,0.6468128781483802
+warm,efficient,51,petunia,0.260226147099297
+warm,efficient,52,wild pansy,0.4224234361060247
+warm,efficient,53,primula,0.20819619372025921
+warm,efficient,54,sunflower,0.39855002314797483
+warm,efficient,55,pelargonium,0.42858145613153187
+warm,efficient,56,bishop of llandaff,0.9545389610389611
+warm,efficient,57,gaura,0.510565992180381
+warm,efficient,58,geranium,0.9830769230769232
+warm,efficient,59,orange dahlia,0.6938821085553839
+warm,efficient,60,pink-yellow dahlia?,0.8996578986888585
+warm,efficient,61,cautleya spicata,0.8810039535627772
+warm,efficient,62,japanese anemone,0.2008411580562043
+warm,efficient,63,black-eyed susan,0.7169044106184002
+warm,efficient,64,silverbush,0.852832278832279
+warm,efficient,65,californian poppy,0.5731798211096482
+warm,efficient,66,osteospermum,0.9600296925296925
+warm,efficient,67,spring crocus,0.05580871375257722
+warm,efficient,68,bearded iris,0.2799999745444204
+warm,efficient,69,windflower,0.8055196507935479
+warm,efficient,70,tree poppy,0.6570826422158137
+warm,efficient,71,gazania,0.3575534852411478
+warm,efficient,72,azalea,0.2651306015810321
+warm,efficient,73,water lily,0.3728127322107833
+warm,efficient,74,rose,0.16765211180787537
+warm,efficient,75,thorn apple,0.5615213757424503
+warm,efficient,76,morning glory,0.19549920537935345
+warm,efficient,77,passion flower,0.8112836527844367
+warm,efficient,78,lotus,0.3717052843262916
+warm,efficient,79,toad lily,0.5809221012504294
+warm,efficient,80,anthurium,0.41119415630385847
+warm,efficient,81,frangipani,0.5279038958911669
+warm,efficient,82,clematis,0.17834225615533958
+warm,efficient,83,hibiscus,0.3292110775270275
+warm,efficient,84,columbine,0.4109154872989712
+warm,efficient,85,desert-rose,0.31334825021641444
+warm,efficient,86,tree mallow,0.6852141320400644
+warm,efficient,87,magnolia,0.24411706962753948
+warm,efficient,88,cyclamen,0.28284352711551125
+warm,efficient,89,watercress,0.22283337180239776
+warm,efficient,90,canna lily,0.334145918121223
+warm,efficient,91,hippeastrum,0.46355809576802126
+warm,efficient,92,bee balm,0.47883945850057
+warm,efficient,93,ball moss,0.5207382407387257
+warm,efficient,94,foxglove,0.4789865249715959
+warm,efficient,95,bougainvillea,0.19140011340256546
+warm,efficient,96,camellia,0.13392241470604987
+warm,efficient,97,mallow,0.095266057709468
+warm,efficient,98,mexican petunia,0.2133010281664789
+warm,efficient,99,bromelia,0.5151469109291497
+warm,efficient,100,blanket flower,0.585231793834088
+warm,efficient,101,trumpet creeper,0.12706611615967256
+warm,efficient,102,blackberry lily,0.6778888060716286
+warm,vit,1,pink primrose,0.3361853900482582
+warm,vit,2,hard-leaved pocket orchid,0.4252708860340805
+warm,vit,3,canterbury bells,0.06913325681910298
+warm,vit,4,sweet pea,0.221029073870442
+warm,vit,5,english marigold,0.5420535910482913
+warm,vit,6,tiger lily,0.5907226938481973
+warm,vit,7,moon orchid,0.39695713153451956
+warm,vit,8,bird of paradise,0.7175877561130425
+warm,vit,9,monkshood,0.30480489062747756
+warm,vit,10,globe thistle,0.3369913432587192
+warm,vit,11,snapdragon,0.10809489651419679
+warm,vit,12,colt's foot,0.5206099531895582
+warm,vit,13,king protea,0.598590302769962
+warm,vit,14,spear thistle,0.9092972305472304
+warm,vit,15,yellow iris,0.4616514285563986
+warm,vit,16,globe-flower,0.2382533446155451
+warm,vit,17,purple coneflower,0.3302309655661738
+warm,vit,18,peruvian lily,0.17903993267854842
+warm,vit,19,balloon flower,0.19874987790354637
+warm,vit,20,giant white arum lily,0.2151253433681226
+warm,vit,21,fire lily,0.5014925353042953
+warm,vit,22,pincushion flower,0.6602387421809599
+warm,vit,23,fritillary,0.6767083793263597
+warm,vit,24,red ginger,0.5820149639766319
+warm,vit,25,grape hyacinth,0.3632484432481056
+warm,vit,26,corn poppy,0.24519999171982274
+warm,vit,27,prince of wales feathers,0.4853559068251679
+warm,vit,28,stemless gentian,0.10347766119759101
+warm,vit,29,artichoke,0.9200789667848491
+warm,vit,30,sweet william,0.09819912685032092
+warm,vit,31,carnation,0.06933475801112517
+warm,vit,32,garden phlox,0.1111834882347503
+warm,vit,33,love in the mist,0.2568706756600131
+warm,vit,34,mexican aster,0.41614660740218457
+warm,vit,35,alpine sea holly,0.42915958989591924
+warm,vit,36,ruby-lipped cattleya,0.2133739979362388
+warm,vit,37,cape flower,0.8058790085172618
+warm,vit,38,great masterwort,0.4317989349667689
+warm,vit,39,siam tulip,0.11733266256353972
+warm,vit,40,lenten rose,0.24234226400168582
+warm,vit,41,barbeton daisy,0.5436869556973554
+warm,vit,42,daffodil,0.1312648508073735
+warm,vit,43,sword lily,0.1335084874013682
+warm,vit,44,poinsettia,0.2548064120958159
+warm,vit,45,bolero deep blue,0.17049628476231268
+warm,vit,46,wallflower,0.47718401031085883
+warm,vit,47,marigold,0.7231966687882353
+warm,vit,48,buttercup,0.3405608003519519
+warm,vit,49,oxeye daisy,0.8349867518102814
+warm,vit,50,common dandelion,0.6175870452164423
+warm,vit,51,petunia,0.16034335623756163
+warm,vit,52,wild pansy,0.5348618223043221
+warm,vit,53,primula,0.16909068315289755
+warm,vit,54,sunflower,0.37350124995590994
+warm,vit,55,pelargonium,0.37619040877358456
+warm,vit,56,bishop of llandaff,0.846087314833949
+warm,vit,57,gaura,0.29479117551408274
+warm,vit,58,geranium,0.9963636363636365
+warm,vit,59,orange dahlia,0.7288974304792442
+warm,vit,60,pink-yellow dahlia?,0.867190509272557
+warm,vit,61,cautleya spicata,0.8954523472743288
+warm,vit,62,japanese anemone,0.2889680905631239
+warm,vit,63,black-eyed susan,0.8520271900916185
+warm,vit,64,silverbush,0.9683846153846154
+warm,vit,65,californian poppy,0.5465462496824539
+warm,vit,66,osteospermum,0.8997260149271019
+warm,vit,67,spring crocus,0.08013984482292638
+warm,vit,68,bearded iris,0.10970336345037654
+warm,vit,69,windflower,0.5905154588974332
+warm,vit,70,tree poppy,0.2691187002489929
+warm,vit,71,gazania,0.48786901918072656
+warm,vit,72,azalea,0.19893051233361647
+warm,vit,73,water lily,0.33622174544256767
+warm,vit,74,rose,0.18616295151944098
+warm,vit,75,thorn apple,0.29708012013221213
+warm,vit,76,morning glory,0.2700087959456363
+warm,vit,77,passion flower,0.30590362554671413
+warm,vit,78,lotus,0.36487214205561697
+warm,vit,79,toad lily,0.36115508902753674
+warm,vit,80,anthurium,0.2674923366859635
+warm,vit,81,frangipani,0.348216631176184
+warm,vit,82,clematis,0.06723329459173877
+warm,vit,83,hibiscus,0.22101362991510554
+warm,vit,84,columbine,0.23530625432227054
+warm,vit,85,desert-rose,0.23325805148747727
+warm,vit,86,tree mallow,0.38940941973081483
+warm,vit,87,magnolia,0.29699070008224926
+warm,vit,88,cyclamen,0.11948089183101869
+warm,vit,89,watercress,0.4064852944128545
+warm,vit,90,canna lily,0.2101663460785455
+warm,vit,91,hippeastrum,0.29074107555162176
+warm,vit,92,bee balm,0.30624330650271137
+warm,vit,93,ball moss,0.3876309735060315
+warm,vit,94,foxglove,0.20501539719922307
+warm,vit,95,bougainvillea,0.06227539610917511
+warm,vit,96,camellia,0.041569794541996954
+warm,vit,97,mallow,0.02509281051750457
+warm,vit,98,mexican petunia,0.22489130355953363
+warm,vit,99,bromelia,0.6544320095683961
+warm,vit,100,blanket flower,0.3621871264217963
+warm,vit,101,trumpet creeper,0.14817043565436805
+warm,vit,102,blackberry lily,0.4601162961646283
+warm,fusion,1,pink primrose,0.541129661989489
+warm,fusion,2,hard-leaved pocket orchid,0.8535789325401655
+warm,fusion,3,canterbury bells,0.13628167452557832
+warm,fusion,4,sweet pea,0.3399912867630509
+warm,fusion,5,english marigold,0.6337985422478776
+warm,fusion,6,tiger lily,0.854026644335345
+warm,fusion,7,moon orchid,0.4986275014811515
+warm,fusion,8,bird of paradise,0.8836070113461417
+warm,fusion,9,monkshood,0.5981472987736007
+warm,fusion,10,globe thistle,0.7387142733315502
+warm,fusion,11,snapdragon,0.18415061624416876
+warm,fusion,12,colt's foot,0.6750625723818043
+warm,fusion,13,king protea,0.7594022294546127
+warm,fusion,14,spear thistle,0.8204738359809888
+warm,fusion,15,yellow iris,0.5395751938055457
+warm,fusion,16,globe-flower,0.5105312590188749
+warm,fusion,17,purple coneflower,0.473914597026873
+warm,fusion,18,peruvian lily,0.3528652384842329
+warm,fusion,19,balloon flower,0.4292155916047797
+warm,fusion,20,giant white arum lily,0.3927400971552268
+warm,fusion,21,fire lily,0.7035020058909919
+warm,fusion,22,pincushion flower,0.6680748888309989
+warm,fusion,23,fritillary,0.8082259694311859
+warm,fusion,24,red ginger,0.7221429034562663
+warm,fusion,25,grape hyacinth,0.5742509727055787
+warm,fusion,26,corn poppy,0.586396431655771
+warm,fusion,27,prince of wales feathers,0.6569212478940119
+warm,fusion,28,stemless gentian,0.377570928230036
+warm,fusion,29,artichoke,0.9199750788427259
+warm,fusion,30,sweet william,0.35410534637970376
+warm,fusion,31,carnation,0.2238970482243292
+warm,fusion,32,garden phlox,0.21529836948209766
+warm,fusion,33,love in the mist,0.6077066383123144
+warm,fusion,34,mexican aster,0.4070216437908152
+warm,fusion,35,alpine sea holly,0.5649901502234034
+warm,fusion,36,ruby-lipped cattleya,0.4153121293806164
+warm,fusion,37,cape flower,0.9276794022970494
+warm,fusion,38,great masterwort,0.48797164919312674
+warm,fusion,39,siam tulip,0.2718304157612053
+warm,fusion,40,lenten rose,0.4129749617041691
+warm,fusion,41,barbeton daisy,0.7671055156328265
+warm,fusion,42,daffodil,0.2498548361966709
+warm,fusion,43,sword lily,0.14965983595968152
+warm,fusion,44,poinsettia,0.5702555896038768
+warm,fusion,45,bolero deep blue,0.25589293931706075
+warm,fusion,46,wallflower,0.44630403524579326
+warm,fusion,47,marigold,0.8663448768580346
+warm,fusion,48,buttercup,0.3722798282864906
+warm,fusion,49,oxeye daisy,0.832940925084095
+warm,fusion,50,common dandelion,0.7141195377645103
+warm,fusion,51,petunia,0.24480339318654512
+warm,fusion,52,wild pansy,0.5192531023746085
+warm,fusion,53,primula,0.22841883940531393
+warm,fusion,54,sunflower,0.4393894562791714
+warm,fusion,55,pelargonium,0.45397215816706915
+warm,fusion,56,bishop of llandaff,0.9833160173160174
+warm,fusion,57,gaura,0.4758398814114065
+warm,fusion,58,geranium,0.9854054054054053
+warm,fusion,59,orange dahlia,0.7916735980126359
+warm,fusion,60,pink-yellow dahlia?,0.9456779592956064
+warm,fusion,61,cautleya spicata,0.9511014802191273
+warm,fusion,62,japanese anemone,0.25833026461968733
+warm,fusion,63,black-eyed susan,0.7897581799651846
+warm,fusion,64,silverbush,0.9117840307840307
+warm,fusion,65,californian poppy,0.5995275088335649
+warm,fusion,66,osteospermum,0.9602913752913753
+warm,fusion,67,spring crocus,0.08934078865121117
+warm,fusion,68,bearded iris,0.2525293689315159
+warm,fusion,69,windflower,0.7884791914029444
+warm,fusion,70,tree poppy,0.6274342052692446
+warm,fusion,71,gazania,0.4486670292172013
+warm,fusion,72,azalea,0.25766077736092596
+warm,fusion,73,water lily,0.42029308244399133
+warm,fusion,74,rose,0.19990762900228568
+warm,fusion,75,thorn apple,0.5204397115629099
+warm,fusion,76,morning glory,0.25127397598083856
+warm,fusion,77,passion flower,0.8112544442078413
+warm,fusion,78,lotus,0.47061498604637675
+warm,fusion,79,toad lily,0.565067124651433
+warm,fusion,80,anthurium,0.44918100451630477
+warm,fusion,81,frangipani,0.5872515965484374
+warm,fusion,82,clematis,0.17216697480496204
+warm,fusion,83,hibiscus,0.3700614065456639
+warm,fusion,84,columbine,0.4324542174075726
+warm,fusion,85,desert-rose,0.3180261190226573
+warm,fusion,86,tree mallow,0.6714887911740379
+warm,fusion,87,magnolia,0.31800381346313134
+warm,fusion,88,cyclamen,0.24440414432108143
+warm,fusion,89,watercress,0.3065771734874916
+warm,fusion,90,canna lily,0.3521206841663128
+warm,fusion,91,hippeastrum,0.4654513426675881
+warm,fusion,92,bee balm,0.4654707690421521
+warm,fusion,93,ball moss,0.5187217108944163
+warm,fusion,94,foxglove,0.5418539629206558
+warm,fusion,95,bougainvillea,0.163028014060719
+warm,fusion,96,camellia,0.10432269737695603
+warm,fusion,97,mallow,0.09952223876005659
+warm,fusion,98,mexican petunia,0.2627858160879385
+warm,fusion,99,bromelia,0.6378746935390279
+warm,fusion,100,blanket flower,0.5600495335380561
+warm,fusion,101,trumpet creeper,0.14904502832240912
+warm,fusion,102,blackberry lily,0.701331504282128
